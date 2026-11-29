@@ -3,13 +3,13 @@
 # Uređivač sadržaja web stranice GK „Hrvatski sokol" Vinkovci (Sveltia CMS)
 # Otvara se na adresi stranice + /admin
 #
-# Repozitorij: github.com/projekt72doramijakovic-sketch/gk-hrvatski-sokol-vinkovci
-# (ako se repozitorij prebaci na klupsku organizaciju, promijeniti redak "repo")
+# Repozitorij: github.com/gk-hrvatski-sokol-vinkovci/gk-hrvatski-sokol-vinkovci (klupska organizacija)
+# (ako se repozitorij premjesti, promijeniti redak "repo")
 # =====================================================================
 
 backend:
   name: github
-  repo: projekt72doramijakovic-sketch/gk-hrvatski-sokol-vinkovci
+  repo: gk-hrvatski-sokol-vinkovci/gk-hrvatski-sokol-vinkovci
   branch: main
   commit_messages:
     create: 'Dodano: {{collection}} „{{slug}}"'
