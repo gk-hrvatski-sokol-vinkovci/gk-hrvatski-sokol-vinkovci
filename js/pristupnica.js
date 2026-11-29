@@ -125,9 +125,11 @@
     fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: podaci.toString() })
       .then(function (r) {
         if (!r.ok) throw r.status;
-        form.reset();
-        msg.textContent = 'Hvala! Prijava je poslana klubu. Javit ćemo vam se uskoro – dobro došli među Sokole! Potpisanu pristupnicu (Ispiši) donesite na prvi trening.';
+        // Obrazac se namjerno ne čisti – podaci ostaju za ispis potpisane pristupnice.
+        msg.textContent = 'Hvala! Prijava je poslana klubu. Javit ćemo vam se uskoro – dobro došli među Sokole! Sada možete kliknuti „Ispiši / spremi PDF" i potpisanu pristupnicu donijeti na prvi trening.';
         msg.className = 'form-msg ok';
+        gumb.textContent = 'Prijava poslana ✓';
+        poslano = true;
         msg.scrollIntoView({ behavior: 'smooth', block: 'center' });
       })
       .catch(function () {
@@ -135,8 +137,9 @@
         msg.className = 'form-msg err';
         setTimeout(posaljiMailom, 1200);
       })
-      .then(function () { gumb.disabled = false; });
+      .then(function () { gumb.disabled = poslano; });   // nakon uspjeha gumb ostaje isključen (nema dvostruke prijave)
   });
+  var poslano = false;
 
   document.getElementById('ispis').addEventListener('click', function () { window.print(); });
 
@@ -144,6 +147,8 @@
     setTimeout(function () {
       form.querySelectorAll('.invalid').forEach(function (el) { el.classList.remove('invalid'); });
       msg.textContent = '';
+      poslano = false;
+      var g = form.querySelector('button[type="submit"]'); g.disabled = false; g.textContent = 'Pošalji prijavu';
       datum.value = new Date().toISOString().slice(0, 10);
       osvjeziRoditelja();
     }, 0);
