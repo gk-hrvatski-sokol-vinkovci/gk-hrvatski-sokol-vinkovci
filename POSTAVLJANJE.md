@@ -39,10 +39,17 @@ Izvor: https://sveltiacms.app/docs/backends/github (odjeljak „Using Netlify").
 
 ### Prijave s pristupnice
 
-1. Netlify sam prepoznaje obrazac `pristupnica` pri objavi.
-2. Projekt → **Forms** → uključiti prikupljanje obrazaca (*Enable form detection*), pa ponovno objaviti.
-3. **Forms → pristupnica → Form notifications → Add notification → Email notification** →
-   upisati e-adresu kluba. Svaka prijava stiže na tu adresu.
+1. Netlify → projekt → **Manage → Forms → Settings** → uključiti **Find forms on your pages**
+   (*Form detection*). Uključeno 29. 11. 2026.
+2. Netlify obrazac `pristupnica` prepoznaje tek pri **sljedećoj objavi** nakon uključivanja.
+3. **Manage → Forms → Notifications** → dodati obavijest e-poštom za obrazac `pristupnica`.
+   - Zasad: **magda1975@hotmail.com** (voditeljica) – dok ne potvrdi da prijave stižu.
+   - Kasnije: klupska adresa **gkvinkovci.clanstvo@gmail.com** (vodi je trenerica, trenutno
+     na porodiljnom) – kad klub odluči tko čita prijave.
+4. Sve prijave vidljive su i u Netlifyju: **Manage → Forms → Submissions**.
+
+Ne koristiti prijedloge s iskricom (*Add a contact form* i sl.) – oni pokreću Netlifyjevog
+agenta, koji bi dodao novi obrazac i trošio kredite.
 
 Napomena: podaci s pristupnice (OIB, zdravstvene napomene) pohranjuju se kod Netlifyja.
 Tekst privole na pristupnici treba uskladiti s tim (klub kao voditelj obrade).
