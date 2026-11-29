@@ -1,0 +1,223 @@
+{
+  "fotografije": [
+    {
+      "slika": "img/galerija/2026-11-ph-zadar-patrik-roko.jpg",
+      "mala": "img/galerija/2026-11-ph-zadar-patrik-roko-mala.jpg",
+      "opis": "Patrik i Roko – 4. i 5. na Prvenstvu Hrvatske, Zadar",
+      "datum": "2026-11-01",
+      "izvor": "https://novosti.hr/patrik-kordic-cetvrti-roko-maslac-peti-u-hrvatskoj/"
+    },
+    {
+      "slika": "img/galerija/2026-10-osijek-juniori-1.jpg",
+      "mala": "img/galerija/2026-10-osijek-juniori-1-mala.jpg",
+      "opis": "Juniori ekipno najbolji u Osijeku",
+      "datum": "2026-10-01",
+      "izvor": "https://www.facebook.com/groups/247378768691708/posts/28434585029544371/"
+    },
+    {
+      "slika": "img/galerija/2026-10-osijek-juniori-2.jpg",
+      "mala": "img/galerija/2026-10-osijek-juniori-2-mala.jpg",
+      "opis": "Gimnastičarke s trenericom, Osijek",
+      "datum": "2026-10-01",
+      "izvor": "https://www.facebook.com/groups/247378768691708/posts/28434585029544371/"
+    },
+    {
+      "slika": "img/galerija/2026-09-nastup-pozornica.jpg",
+      "mala": "img/galerija/2026-09-nastup-pozornica-mala.jpg",
+      "opis": "Nastup gimnastičara na pozornici",
+      "datum": "2026-09-01"
+    },
+    {
+      "slika": "img/galerija/2026-10-osijek-mladje-juniorke.jpg",
+      "mala": "img/galerija/2026-10-osijek-mladje-juniorke-mala.jpg",
+      "opis": "Mlađe juniorke – ekipna bronca, Osijek",
+      "datum": "2026-10-01"
+    },
+    {
+      "slika": "img/galerija/2026-06-ph-ekipno-zlato.jpg",
+      "mala": "img/galerija/2026-06-ph-ekipno-zlato-mala.jpg",
+      "opis": "Ekipno zlato na Prvenstvu Hrvatske",
+      "datum": "2026-06-01"
+    },
+    {
+      "slika": "img/galerija/2025-08-gimnasticarke-sprava.jpg",
+      "mala": "img/galerija/2025-08-gimnasticarke-sprava-mala.jpg",
+      "opis": "Gimnastičarke na spravi",
+      "datum": "2025-08-01"
+    },
+    {
+      "slika": "img/galerija/2025-08-gimnasticari-medalje.jpg",
+      "mala": "img/galerija/2025-08-gimnasticari-medalje-mala.jpg",
+      "opis": "Gimnastičari s medaljama i trenerima",
+      "datum": "2025-08-01"
+    },
+    {
+      "slika": "img/galerija/2024-11-ph-patrik-prvak.jpg",
+      "mala": "img/galerija/2024-11-ph-patrik-prvak-mala.jpg",
+      "opis": "Patrik Kordić – prvak Hrvatske",
+      "datum": "2024-11-01"
+    },
+    {
+      "slika": "img/galerija/2025-02-trening-stoj.jpg",
+      "mala": "img/galerija/2025-02-trening-stoj-mala.jpg",
+      "opis": "Trening – stoj uz ribstole",
+      "datum": "2025-02-01"
+    },
+    {
+      "slika": "img/galerija/2025-08-gimnasticarke-ekipa.jpg",
+      "mala": "img/galerija/2025-08-gimnasticarke-ekipa-mala.jpg",
+      "opis": "Ekipa gimnastičarki",
+      "datum": "2025-08-01"
+    },
+    {
+      "slika": "img/galerija/2026-08-trening-na-otvorenom.jpg",
+      "mala": "img/galerija/2026-08-trening-na-otvorenom-mala.jpg",
+      "opis": "Kondicijski trening na otvorenom",
+      "datum": "2026-08-01"
+    },
+    {
+      "slika": "img/galerija/2026-06-aurelia-skok-u-dalj.jpg",
+      "mala": "img/galerija/2026-06-aurelia-skok-u-dalj-mala.jpg",
+      "opis": "Aurelia – skok u dalj",
+      "datum": "2026-06-01"
+    },
+    {
+      "slika": "img/galerija/2026-06-aurelia-sprint.jpg",
+      "mala": "img/galerija/2026-06-aurelia-sprint-mala.jpg",
+      "opis": "Aurelia – sprint",
+      "datum": "2026-06-01"
+    },
+    {
+      "slika": "img/galerija/2026-06-aurelia-postolje.jpg",
+      "mala": "img/galerija/2026-06-aurelia-postolje-mala.jpg",
+      "opis": "Aurelia – na postolju",
+      "datum": "2026-06-01"
+    },
+    {
+      "slika": "img/galerija/2026-06-aurelia-trcanje.jpg",
+      "mala": "img/galerija/2026-06-aurelia-trcanje-mala.jpg",
+      "opis": "Aurelia – utrka",
+      "datum": "2026-06-01"
+    },
+    {
+      "slika": "img/galerija/2026-06-aurelia-proglasenje.jpg",
+      "mala": "img/galerija/2026-06-aurelia-proglasenje-mala.jpg",
+      "opis": "Aurelia – proglašenje",
+      "datum": "2026-06-01"
+    },
+    {
+      "slika": "img/galerija/2026-06-aurelia-utrka.jpg",
+      "mala": "img/galerija/2026-06-aurelia-utrka-mala.jpg",
+      "opis": "Aurelia – na stazi",
+      "datum": "2026-06-01"
+    },
+    {
+      "slika": "img/galerija/2026-10-osijek-proglasenje.jpg",
+      "mala": "img/galerija/2026-10-osijek-proglasenje-mala.jpg",
+      "opis": "Proglašenje pobjednika, Osijek",
+      "datum": "2026-10-01"
+    },
+    {
+      "slika": "img/galerija/2026-10-osijek-natjecanje.jpg",
+      "mala": "img/galerija/2026-10-osijek-natjecanje-mala.jpg",
+      "opis": "Natjecanje u Osijeku",
+      "datum": "2026-10-01"
+    },
+    {
+      "slika": "img/galerija/2026-10-trening.jpg",
+      "mala": "img/galerija/2026-10-trening-mala.jpg",
+      "opis": "Trening u dvorani",
+      "datum": "2026-10-01"
+    },
+    {
+      "slika": "img/galerija/2026-03-natjecanje.jpg",
+      "mala": "img/galerija/2026-03-natjecanje-mala.jpg",
+      "opis": "Na postolju",
+      "datum": "2026-03-01"
+    },
+    {
+      "slika": "img/galerija/2025-10-120-godina-pozivnica.jpg",
+      "mala": "img/galerija/2025-10-120-godina-pozivnica-mala.jpg",
+      "opis": "Pozivnica – 120 godina Hrvatskog sokola Vinkovci",
+      "datum": "2025-10-01"
+    },
+    {
+      "slika": "img/galerija/2025-02-trening-djevojcice.jpg",
+      "mala": "img/galerija/2025-02-trening-djevojcice-mala.jpg",
+      "opis": "Trening gimnastičarki",
+      "datum": "2025-02-01"
+    },
+    {
+      "slika": "img/galerija/2024-11-roko-patrik-medalje.jpg",
+      "mala": "img/galerija/2024-11-roko-patrik-medalje-mala.jpg",
+      "opis": "Roko i Patrik – dosadašnja kolekcija medalja",
+      "datum": "2024-11-01"
+    },
+    {
+      "slika": "img/galerija/2024-11-valpovo-postolje.jpg",
+      "mala": "img/galerija/2024-11-valpovo-postolje-mala.jpg",
+      "opis": "Na postolju u Valpovu",
+      "datum": "2024-11-01"
+    },
+    {
+      "slika": "img/galerija/2024-11-valpovo.jpg",
+      "mala": "img/galerija/2024-11-valpovo-mala.jpg",
+      "opis": "Natjecanje u Valpovu – 100. obljetnica GD „Hrvatski sokol\" Valpovo",
+      "datum": "2024-11-01"
+    },
+    {
+      "slika": "img/galerija/2023-11-zadar-mladji-juniori.jpg",
+      "mala": "img/galerija/2023-11-zadar-mladji-juniori-mala.jpg",
+      "opis": "Mlađi juniori, Zadar",
+      "datum": "2023-11-01"
+    },
+    {
+      "slika": "img/galerija/2023-06-patrik-prvak-hrvatske.jpg",
+      "mala": "img/galerija/2023-06-patrik-prvak-hrvatske-mala.jpg",
+      "opis": "Patrik Kordić – prvak Hrvatske 2023.",
+      "datum": "2023-06-01"
+    },
+    {
+      "slika": "img/galerija/2026-09-djecji-crtezi.jpg",
+      "mala": "img/galerija/2026-09-djecji-crtezi-mala.jpg",
+      "opis": "Gimnastika očima naših najmlađih",
+      "datum": "2026-09-01"
+    },
+    {
+      "slika": "img/galerija/2021-09-natjecanje-ekipa.jpg",
+      "mala": "img/galerija/2021-09-natjecanje-ekipa-mala.jpg",
+      "opis": "Ekipa gimnastičarki s trenericama",
+      "datum": "2021-09-01"
+    },
+    {
+      "slika": "img/galerija/2021-09-natjecanje-1.jpg",
+      "mala": "img/galerija/2021-09-natjecanje-1-mala.jpg",
+      "opis": "S medaljama i diplomama",
+      "datum": "2021-09-01"
+    },
+    {
+      "slika": "img/galerija/2021-09-natjecanje-2.jpg",
+      "mala": "img/galerija/2021-09-natjecanje-2-mala.jpg",
+      "opis": "Natjecanje",
+      "datum": "2021-09-01"
+    },
+    {
+      "slika": "img/galerija/2021-09-natjecanje-3.jpg",
+      "mala": "img/galerija/2021-09-natjecanje-3-mala.jpg",
+      "opis": "Proglašenje ekipa",
+      "datum": "2021-09-01"
+    },
+    {
+      "slika": "img/galerija/2021-09-nastup-na-otvorenom-1.jpg",
+      "mala": "img/galerija/2021-09-nastup-na-otvorenom-1-mala.jpg",
+      "opis": "Nastup na otvorenom",
+      "datum": "2021-09-01"
+    },
+    {
+      "slika": "img/galerija/2021-09-nastup-na-otvorenom-2.jpg",
+      "mala": "img/galerija/2021-09-nastup-na-otvorenom-2-mala.jpg",
+      "opis": "Nastup na otvorenom",
+      "datum": "2021-09-01"
+    }
+  ]
+}

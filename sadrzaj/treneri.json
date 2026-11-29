@@ -1,0 +1,29 @@
+{
+  "treneri": [
+    {
+      "ime": "Magdalena Mijaković Alozieuwa",
+      "uloga": "Trenerica · sutkinja",
+      "program": "Ženska sportska gimnastika"
+    },
+    {
+      "ime": "Vukosava Lozanović",
+      "uloga": "Trenerica",
+      "program": "Ženska sportska gimnastika"
+    },
+    {
+      "ime": "Dunja Perica",
+      "uloga": "Trenerica · sutkinja",
+      "program": "Ženska sportska gimnastika"
+    },
+    {
+      "ime": "Tomislav Gudek",
+      "uloga": "Trener · sudac",
+      "program": "Muška sportska gimnastika"
+    },
+    {
+      "ime": "Marko Simon",
+      "uloga": "Trener · sudac",
+      "program": "Muška sportska gimnastika"
+    }
+  ]
+}

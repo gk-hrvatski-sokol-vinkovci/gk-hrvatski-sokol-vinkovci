@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pristupnica – GK Hrvatski Sokol</title>
+  <meta name="description" content="Pristupnica za učlanjenje u Gimnastički klub „Hrvatski sokol" Vinkovci.">
+  <link rel="icon" href="img/logo.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=6">
+  <link rel="stylesheet" href="css/pristupnica.css?v=5">
+</head>
+<body class="page-form">
+
+<header class="site-header no-print">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Početna">
+      <span class="brand-logo"><img src="img/logo.jpg" alt="Grb GK Hrvatski sokol Vinkovci" width="46" height="48"></span>
+      <span class="brand-text"><small>Gimnastički klub</small><strong>Hrvatski sokol</strong><em>Vinkovci</em></span>
+    </a>
+    <a class="back" href="index.html">← Natrag na stranicu</a>
+  </div>
+</header>
+
+<section class="form-hero no-print">
+  <div class="wrap">
+    <p class="eyebrow light">Upisi novih članova</p>
+    <h1>Pristupnica</h1>
+    <p>Ispunite podatke, a zatim pristupnicu <strong>pošaljite e-poštom</strong> ili je <strong>ispišite</strong>, potpišite i predajte trenerima u dvorani.</p>
+    <ol class="progress" aria-hidden="true">
+      <li>Član</li><li>Program</li><li>Roditelj</li><li>Zdravlje</li><li>Izjave</li>
+    </ol>
+  </div>
+</section>
+
+<main class="wrap form-main">
+  <!-- Netlify Forms: prijave stižu u Netlify (Forms → pristupnica) i na e-poštu kluba -->
+  <form id="pristupnica" class="app-form" name="pristupnica" method="POST" data-netlify="true" netlify-honeypot="web-adresa" novalidate>
+    <input type="hidden" name="form-name" value="pristupnica">
+    <input type="hidden" name="sazetak" value="">
+    <p hidden><label>Ne ispunjavati: <input name="web-adresa" tabindex="-1" autocomplete="off"></label></p>
+
+    <!-- Zaglavlje za ispis -->
+    <div class="print-head">
+      <img src="img/logo.jpg" alt="">
+      <div>
+        <strong>Gimnastički klub „Hrvatski sokol" Vinkovci</strong><br>
+        Rudina Sopot 10, 32100 Vinkovci · OIB 37150298340
+      </div>
+      <h1>PRISTUPNICA</h1>
+    </div>
+
+    <!-- 1. ČLAN -->
+    <fieldset class="block">
+      <legend><span class="num">1</span> Podaci o novom članu</legend>
+      <div class="grid">
+        <label>Ime <b>*</b><input name="ime" autocomplete="off" required></label>
+        <label>Prezime <b>*</b><input name="prezime" autocomplete="off" required></label>
+        <label>Datum rođenja <b>*</b><input name="datum_rodjenja" type="date" required></label>
+        <div class="field">
+          <span class="lbl">Spol <b>*</b></span>
+          <div class="seg">
+            <label><input type="radio" name="spol" value="Ž" required><span>Ženski</span></label>
+            <label><input type="radio" name="spol" value="M"><span>Muški</span></label>
+          </div>
+        </div>
+        <label>OIB <b>*</b><input name="oib" inputmode="numeric" maxlength="11" pattern="\d{11}" required><small class="hint">11 znamenki</small></label>
+        <label>Škola i razred<input name="skola" placeholder="npr. OŠ … , 3. razred"></label>
+        <label class="span-2">Adresa stanovanja <b>*</b><input name="adresa" placeholder="Ulica i kućni broj" required></label>
+        <label>Poštanski broj <b>*</b><input name="postanski" inputmode="numeric" value="32100" required></label>
+        <label>Mjesto <b>*</b><input name="mjesto" value="Vinkovci" required></label>
+      </div>
+    </fieldset>
+
+    <!-- 2. PROGRAM -->
+    <fieldset class="block">
+      <legend><span class="num">2</span> Željeni program</legend>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="program" value="Gombaonica (predškolska dob)" required>
+          <span><strong>Gombaonica</strong><small>predškolska dob · <span data-termin="Gombaonica">uto i čet · 19:30–20:30</span></small></span></label>
+        <label class="choice"><input type="radio" name="program" value="Rekreativna grupa">
+          <span><strong>Rekreativna grupa</strong><small>djevojčice i dječaci, školski uzrast · <span data-termin="Rekreativna">uto i čet · 19:30–20:30</span></small></span></label>
+        <label class="choice"><input type="radio" name="program" value="Natjecateljski – osnovni program">
+          <span><strong>Osnovni program</strong><small>natjecateljski · <span data-termin="Natjecatelj">pon i sri 19:30–21:30, sub 10:00–12:00</span></small></span></label>
+        <label class="choice"><input type="radio" name="program" value="Natjecateljski – obavezni program">
+          <span><strong>Obavezni program</strong><small>natjecateljski · <span data-termin="Natjecatelj">pon i sri 19:30–21:30, sub 10:00–12:00</span></small></span></label>
+        <label class="choice"><input type="radio" name="program" value="Natjecateljski – slobodni program">
+          <span><strong>Slobodni program</strong><small>natjecateljski · <span data-termin="Natjecatelj">pon i sri 19:30–21:30, sub 10:00–12:00</span></small></span></label>
+        <label class="choice"><input type="radio" name="program" value="Ne znam – savjetujte me">
+          <span><strong>Ne znam</strong><small>trener će predložiti grupu</small></span></label>
+      </div>
+      <label class="mt">Prethodno iskustvo u gimnastici ili drugom sportu<textarea name="iskustvo" rows="2" placeholder="npr. 1 godina gimnastike u drugom klubu, ples…"></textarea></label>
+    </fieldset>
+
+    <!-- 3. RODITELJ -->
+    <fieldset class="block" id="blok-roditelj">
+      <legend><span class="num">3</span> Roditelj / skrbnik <small id="maloljetan-napomena">(obvezno za maloljetne članove)</small></legend>
+      <div class="grid">
+        <label>Ime i prezime <b class="req-rod">*</b><input name="roditelj" class="rod"></label>
+        <label>Odnos prema članu<select name="odnos"><option>majka</option><option>otac</option><option>skrbnik</option></select></label>
+        <label>Mobitel <b class="req-rod">*</b><input name="telefon" type="tel" class="rod" placeholder="09x xxx xxxx"></label>
+        <label>E-pošta <b class="req-rod">*</b><input name="email" type="email" class="rod"></label>
+        <label class="span-2">Drugi kontakt (ime i broj)<input name="kontakt2" placeholder="npr. otac – 09x xxx xxxx"></label>
+      </div>
+    </fieldset>
+
+    <!-- 4. ZDRAVLJE -->
+    <fieldset class="block">
+      <legend><span class="num">4</span> Zdravstvene napomene</legend>
+      <label>Alergije, kronične bolesti, ozljede ili lijekovi o kojima trener treba znati<textarea name="zdravlje" rows="3" placeholder="Ako nema, upišite „nema"."></textarea></label>
+    </fieldset>
+
+    <!-- 5. IZJAVE -->
+    <fieldset class="block">
+      <legend><span class="num">5</span> Izjave i privole</legend>
+      <label class="check"><input type="checkbox" name="pristup" required>
+        <span>Pristupam Gimnastičkom klubu „Hrvatski sokol" Vinkovci, prihvaćam Statut i pravila kluba te se obvezujem redovito plaćati članarinu. <b>*</b></span></label>
+      <label class="check"><input type="checkbox" name="odgovornost" required>
+        <span>Upoznat/a sam s time da gimnastika uključuje tjelesni napor i rizik od ozljede te da član trenira prema uputama trenera. <b>*</b></span></label>
+      <label class="check"><input type="checkbox" name="gdpr" required>
+        <span>Suglasan/na sam da klub obrađuje navedene osobne podatke radi vođenja evidencije članova, prijava na natjecanja i komunikacije s članovima, u skladu s Općom uredbom o zaštiti podataka (EU) 2016/679. <b>*</b></span></label>
+      <div class="field photo">
+        <span class="lbl">Objava fotografija i rezultata (ime, prezime, plasman) na Facebooku i web-stranici kluba te u medijima:</span>
+        <div class="seg">
+          <label><input type="radio" name="foto" value="DA" required><span>Dopuštam</span></label>
+          <label><input type="radio" name="foto" value="NE"><span>Ne dopuštam</span></label>
+        </div>
+      </div>
+      <p class="small">Privole se mogu u svakom trenutku povući pisanom obavijesti klubu.</p>
+    </fieldset>
+
+    <!-- POTPIS -->
+    <fieldset class="block sign">
+      <legend><span class="num">✓</span> Potvrda</legend>
+      <div class="grid">
+        <label>Mjesto<input name="mjesto_potpisa" value="Vinkovci"></label>
+        <label>Datum<input name="datum" type="date" id="datum"></label>
+        <label class="span-2">Ime i prezime potpisnika (roditelj ili punoljetni član) <b>*</b><input name="potpisnik" required></label>
+      </div>
+      <div class="sign-lines">
+        <div><span></span>Potpis podnositelja</div>
+        <div><span></span>Zaprimio za klub</div>
+      </div>
+    </fieldset>
+
+    <div class="actions no-print">
+      <p class="form-msg" role="status" aria-live="polite"></p>
+      <div class="btns">
+        <button type="submit" class="btn btn-blue">Pošalji prijavu</button>
+        <button type="button" class="btn" id="ispis">Ispiši / spremi PDF</button>
+        <button type="reset" class="btn btn-plain">Očisti</button>
+      </div>
+      <p class="small">„Pošalji prijavu" šalje podatke izravno klubu. Potpisanu pristupnicu (Ispiši) predajte trenerima u dvorani.</p>
+    </div>
+  </form>
+
+  <aside class="info no-print">
+    <div class="info-card">
+      <h3>Gdje i kada?</h3>
+      <p>Dvorana OŠ I. G. Kovačića i OŠ J. Kozarca (4. i 3. škola), Hrvatskih žrtava 11, Vinkovci.</p>
+      <p>Upisi su u dvorani, u terminima prije treninga.</p>
+    </div>
+    <div class="info-card">
+      <h3>Što donijeti?</h3>
+      <ul>
+        <li>potpisanu pristupnicu</li>
+        <li>sportsku odjeću, bosonogi ili gimnastičke papučice</li>
+      </ul>
+    </div>
+    <div class="info-card">
+      <h3>Pitanja?</h3>
+      <p><a href="tel:+38598860213">098 860 213</a><br><a href="mailto:magda1975@hotmail.com">magda1975@hotmail.com</a></p>
+    </div>
+  </aside>
+</main>
+
+<footer class="site-footer no-print">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span class="brand-logo"><img src="img/logo.jpg" alt=""></span>
+      <p>© <span id="godina">2026</span> GK „Hrvatski sokol" Vinkovci · OIB 37150298340</p>
+    </div>
+    <a href="index.html">Na početnu</a>
+  </div>
+</footer>
+
+<script src="js/pristupnica.js?v=7"></script>
+<script src="js/termini.js?v=1"></script>
+</body>
+</html>

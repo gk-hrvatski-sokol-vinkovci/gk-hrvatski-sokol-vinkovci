@@ -1,0 +1,14 @@
+# Netlify – stranica nema korak izgradnje, objavljuje se mapa kakva jest
+[build]
+  publish = "."
+
+# Sadržaj se mijenja preko /admin – preglednik neka uvijek provjeri novu verziju
+[[headers]]
+  for = "/sadrzaj/*"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"

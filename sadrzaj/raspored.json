@@ -1,0 +1,37 @@
+{
+  "sezona": "2026./2027.",
+  "napomena": "Treninzi od 7. rujna 2026. O promjenama termina obavještavamo u dvorani i u Facebook grupi kluba.",
+  "dvorana": "Dvorana OŠ I. G. Kovačića i OŠ J. Kozarca (4. i 3. škola), Hrvatskih žrtava 11, Vinkovci",
+  "grupe": [
+    {
+      "naziv": "Gombaonica",
+      "opis": "predškolska dob",
+      "pon": "",
+      "uto": "19:30–20:30",
+      "sri": "",
+      "cet": "19:30–20:30",
+      "pet": "",
+      "sub": ""
+    },
+    {
+      "naziv": "Rekreativna grupa",
+      "opis": "djevojčice i dječaci, školski uzrast",
+      "pon": "",
+      "uto": "19:30–20:30",
+      "sri": "",
+      "cet": "19:30–20:30",
+      "pet": "",
+      "sub": ""
+    },
+    {
+      "naziv": "Natjecatelji/ce",
+      "opis": "osnovni, obavezni, slobodni program",
+      "pon": "19:30–21:30",
+      "uto": "",
+      "sri": "19:30–21:30",
+      "cet": "",
+      "pet": "",
+      "sub": "10:00–12:00"
+    }
+  ]
+}

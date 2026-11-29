@@ -1,0 +1,6 @@
+# Ne objavljuje se na web
+_arhiva/
+*.zip
+Thumbs.db
+desktop.ini
+.DS_Store

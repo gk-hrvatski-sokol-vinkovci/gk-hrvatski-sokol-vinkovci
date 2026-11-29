@@ -1,0 +1,148 @@
+/* Pristupnica – GK Hrvatski sokol Vinkovci */
+.page-form { background: var(--silver-100); }
+.back { text-decoration: none; font-weight: 600; font-size: .95rem; }
+
+.form-hero { position: relative; color: #fff; padding: 3rem 0 5.5rem; overflow: hidden;
+  background:
+    radial-gradient(ellipse at 85% 0%, rgba(120,170,255,.35), transparent 55%),
+    linear-gradient(115deg, transparent 55%, rgba(255,255,255,.07) 60%, transparent 66%),
+    linear-gradient(160deg, var(--blue-900), var(--blue-700)); }
+.form-hero h1 { font-size: clamp(2.6rem, 6vw, 4rem); text-transform: uppercase; font-weight: 800; margin-bottom: .2em;
+  background: var(--silver-text); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.form-hero p { color: #cfdaf0; max-width: 60ch; }
+.progress { list-style: none; padding: 0; margin: 1.6rem 0 0; display: flex; flex-wrap: wrap; gap: .5rem; counter-reset: s; }
+.progress li { counter-increment: s; font-size: .85rem; color: #fff; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.22); border-radius: 999px; padding: .3em .9em .3em .35em; display: flex; align-items: center; gap: .45rem; }
+.progress li::before { content: counter(s); width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: .75rem; color: var(--blue-900); background: var(--silver-grad); }
+
+.form-main { display: grid; grid-template-columns: 1fr 300px; gap: 1.5rem; align-items: start; margin-top: -3.5rem; padding-bottom: 4rem; position: relative; }
+
+.app-form { display: grid; gap: 1.2rem; }
+.block { margin: 0; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; padding: 1.6rem 1.6rem 1.4rem; box-shadow: var(--shadow); min-width: 0; }
+.block legend { float: left; width: 100%; padding: 0; margin-bottom: 1.1rem; font: 700 1.45rem var(--head); color: var(--blue-800); display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; }
+.block legend + * { clear: both; }
+.block legend small { font: 400 .85rem var(--body); color: var(--muted); }
+.num { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; font-size: 1rem; color: #fff; background: linear-gradient(135deg, var(--blue-500), var(--blue-800)); box-shadow: 0 0 0 3px #fff, 0 0 0 4px var(--silver-300); }
+
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.2rem; }
+.span-2 { grid-column: span 2; }
+.mt { margin-top: 1rem; }
+.app-form label, .field { display: grid; gap: .35rem; font-size: .9rem; font-weight: 500; color: var(--ink); }
+.app-form b { color: var(--blue-500); }
+.hint { font-weight: 400; color: var(--muted); font-size: .78rem; }
+.app-form input:not([type=radio]):not([type=checkbox]), .app-form textarea, .app-form select {
+  font: inherit; font-weight: 400; padding: .72em .9em; border: 1px solid var(--line); border-radius: 10px; width: 100%; background: var(--silver-100); color: var(--ink); transition: border-color .15s, background .15s, box-shadow .15s; }
+.app-form input:focus, .app-form textarea:focus, .app-form select:focus { outline: none; border-color: var(--blue-500); background: #fff; box-shadow: 0 0 0 3px rgba(42,107,224,.18); }
+.app-form .invalid { border-color: #c62828 !important; background: #fff5f5 !important; }
+
+/* Segmentirani izbor (spol, foto) */
+.seg { display: inline-flex; background: var(--silver-100); border: 1px solid var(--line); border-radius: 10px; padding: 3px; gap: 3px; width: max-content; max-width: 100%; }
+.seg label { display: block; cursor: pointer; }
+.seg input { position: absolute; opacity: 0; pointer-events: none; }
+.seg span { display: block; padding: .5em 1.1em; border-radius: 8px; font-weight: 500; color: var(--muted); transition: .15s; }
+.seg input:checked + span { background: linear-gradient(135deg, var(--blue-600), var(--blue-800)); color: #fff; box-shadow: 0 3px 8px rgba(18,59,128,.25); }
+.seg input:focus-visible + span { outline: 2px solid var(--blue-500); }
+
+/* Kartice programa */
+.choices { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: .8rem; }
+.choice { position: relative; cursor: pointer; }
+.choice input { position: absolute; opacity: 0; }
+.choice span { display: grid; gap: .2rem; height: 100%; padding: 1rem 1.1rem 1rem 2.8rem; border: 1px solid var(--line); border-radius: 12px; background: #fff; transition: .15s; position: relative; }
+.choice span::before { content: ""; position: absolute; left: 1rem; top: 1.15rem; width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--silver-400); background: #fff; transition: .15s; }
+.choice strong { color: var(--blue-800); font-weight: 600; }
+.choice small { color: var(--muted); font-weight: 400; font-size: .8rem; }
+.choice:hover span { border-color: var(--silver-400); }
+.choice input:checked + span { border-color: var(--blue-500); background: var(--blue-50); box-shadow: 0 0 0 3px rgba(42,107,224,.15); }
+.choice input:checked + span::before { border-color: var(--blue-600); background: radial-gradient(circle, var(--blue-600) 45%, #fff 50%); }
+.choice input:focus-visible + span { outline: 2px solid var(--blue-500); }
+
+/* Potvrdni okviri */
+.check { display: flex !important; gap: .75rem; align-items: flex-start; font-weight: 400 !important; padding: .8rem 0; border-top: 1px solid var(--line); line-height: 1.5; }
+.check:first-of-type { border-top: 0; }
+.check input { width: 20px; height: 20px; margin: .15rem 0 0; flex: none; accent-color: var(--blue-600); }
+.field.photo { padding: .8rem 0; border-top: 1px solid var(--line); font-weight: 400; }
+
+/* Potpis */
+.sign-lines { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 2.2rem; font-size: .85rem; color: var(--muted); text-align: center; }
+.sign-lines span { display: block; border-bottom: 1px solid var(--silver-500); height: 2.2rem; margin-bottom: .4rem; }
+
+/* Akcije */
+.actions { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.4rem 1.6rem; box-shadow: var(--shadow); }
+.btns { display: flex; flex-wrap: wrap; gap: .7rem; margin: .3rem 0 .8rem; }
+.btn-plain { background: transparent; border: 1px solid var(--line); box-shadow: none; color: var(--muted); }
+.form-msg { margin: 0; font-weight: 500; font-size: .92rem; }
+.form-msg:empty { display: none; }
+.form-msg.ok { color: #1f7a3a; }
+.form-msg.err { color: #c62828; }
+
+/* Bočni stupac */
+.info { display: grid; gap: 1rem; position: sticky; top: 90px; }
+.info-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.3rem 1.4rem; box-shadow: var(--shadow); position: relative; overflow: hidden; }
+.info-card::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 3px; background: var(--silver-grad); }
+.info-card h3 { font-size: 1.2rem; }
+.info-card p, .info-card li { font-size: .9rem; color: var(--muted); }
+.info-card ul { padding-left: 1.1rem; margin: 0; }
+.info-card p:last-child { margin: 0; }
+
+.print-head { display: none; }
+
+@media (max-width: 900px) {
+  .form-main { grid-template-columns: 1fr; }
+  .info { position: static; }
+}
+@media (max-width: 600px) {
+  .grid { grid-template-columns: 1fr; }
+  .span-2 { grid-column: auto; }
+  .block { padding: 1.2rem 1.1rem; }
+  .sign-lines { grid-template-columns: 1fr; gap: 1rem; }
+  .actions { position: static; }
+  .btns .btn { flex: 1 1 100%; text-align: center; }
+}
+
+/* ===== Ispis (A4) ===== */
+@media print {
+  @page { size: A4; margin: 12mm 14mm; }
+  body, .page-form { background: #fff; font-size: 10.5pt; }
+  .no-print, .site-header, .site-footer { display: none !important; }
+  .form-main { display: block; margin: 0; padding: 0; width: 100%; }
+  .print-head { display: grid; grid-template-columns: 52px 1fr auto; align-items: center; gap: 12px; border-bottom: 2px solid var(--blue-800); padding-bottom: 8px; margin-bottom: 10px; font-size: 9pt; }
+  .print-head img { width: 52px; }
+  .print-head h1 { margin: 0; font-size: 22pt; color: var(--blue-800); letter-spacing: .08em; }
+  .app-form { gap: 6px; }
+  .block { box-shadow: none; padding: 8px 12px; border-color: #bbb; break-inside: avoid; }
+  .block legend { font-size: 13pt; margin-bottom: 6px; }
+  .num { width: 20px; height: 20px; font-size: 9pt; box-shadow: none; }
+  .app-form input:not([type=radio]):not([type=checkbox]), .app-form textarea, .app-form select { background: #fff; border: 0; border-bottom: 1px solid #999; border-radius: 0; padding: 2px 0; }
+  .app-form textarea { min-height: 2.4em; resize: none; }
+  .grid { gap: 4px 14px; }
+  .app-form label, .field { gap: 1px; font-size: 9pt; }
+  .hint { display: none; }
+  .choices { grid-template-columns: repeat(3, 1fr); gap: 4px; }
+  .choice span { padding: 4px 6px 4px 24px; border-color: #bbb; }
+  .choice span::before { left: 6px; top: 6px; width: 12px; height: 12px; }
+  .choice small { font-size: 7.5pt; }
+  .check { padding: 3px 0; font-size: 9pt !important; }
+  .seg span { padding: 2px 10px; }
+  .sign-lines { margin-top: 18px; }
+  .block.sign { break-inside: avoid; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+
+/* Natpis i zvjezdica u istom retku */
+.app-form label:not(.check):not(.choice):not(.seg label) { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: .25rem; row-gap: .35rem; }
+.app-form label:not(.check):not(.choice) > input:not([type=radio]):not([type=checkbox]),
+.app-form label:not(.check):not(.choice) > textarea,
+.app-form label:not(.check):not(.choice) > select,
+.app-form label:not(.check):not(.choice) > .hint { flex: 1 1 100%; }
+.seg label { display: block !important; }
+
+/* ===== Smireni izgled (usklađeno s redizajnom 27. 11. 2026.) ===== */
+.page-form { background: var(--sand-100); }
+.form-hero { background: var(--blue-800); }
+.form-hero h1 { text-transform: none; background: none; color: #fff; -webkit-text-fill-color: #fff; }
+.num { background: var(--blue-600); box-shadow: none; }
+.seg input:checked + span { background: var(--blue-600); box-shadow: none; }
+.block { border-color: var(--line); }
+.app-form input:not([type=radio]):not([type=checkbox]), .app-form textarea, .app-form select { background: #fbfaf6; }
+.info-card::before { background: var(--sand-200); }
+.progress li::before { background: #fff; }
+.form-main { margin-top: -3rem; }

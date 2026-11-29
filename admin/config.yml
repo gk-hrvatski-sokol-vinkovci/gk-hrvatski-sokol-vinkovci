@@ -1,0 +1,165 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
+# =====================================================================
+# Uređivač sadržaja web stranice GK „Hrvatski sokol" Vinkovci (Sveltia CMS)
+# Otvara se na adresi stranice + /admin
+#
+# Repozitorij: github.com/projekt72doramijakovic-sketch/gk-hrvatski-sokol-vinkovci
+# (ako se repozitorij prebaci na klupsku organizaciju, promijeniti redak "repo")
+# =====================================================================
+
+backend:
+  name: github
+  repo: projekt72doramijakovic-sketch/gk-hrvatski-sokol-vinkovci
+  branch: main
+  commit_messages:
+    create: 'Dodano: {{collection}} „{{slug}}"'
+    update: 'Izmijenjeno: {{collection}} „{{slug}}"'
+    delete: 'Obrisano: {{collection}} „{{slug}}"'
+    uploadMedia: 'Učitana slika „{{path}}"'
+    deleteMedia: 'Obrisana slika „{{path}}"'
+
+site_url: https://gk-hrvatski-sokol-vinkovci.hr
+display_url: https://gk-hrvatski-sokol-vinkovci.hr
+logo_url: /img/logo.jpg
+
+# Sve slike koje se učitaju preko uređivača spremaju se ovdje
+media_folder: /img/galerija
+public_folder: /img/galerija
+
+media_libraries:
+  default:
+    config:
+      max_file_size: 15000000
+      slugify_filename: true
+  all:
+    transformations:
+      # Fotografije s mobitela automatski se smanjuju i pretvaraju u WebP
+      raster_image:
+        format: webp
+        quality: 82
+        width: 1600
+        height: 1600
+
+collections:
+  - name: sadrzaj
+    label: Sadržaj stranice
+    description: Novosti, fotografije, treneri, raspored i podaci kluba.
+    editor:
+      preview: false
+    files:
+
+      # ---------------- NOVOSTI ----------------
+      - name: novosti
+        label: Novosti i rezultati
+        file: /sadrzaj/novosti.json
+        format: json
+        fields:
+          - name: novosti
+            label: Novosti
+            label_singular: novost
+            widget: list
+            add_to_top: true
+            summary: '{{fields.datum}} – {{fields.naslov}}'
+            fields:
+              - { name: datum, label: Datum, widget: datetime, type: date, required: true }
+              - { name: naslov, label: Naslov, widget: string, required: true }
+              - name: tekst
+                label: Kratki tekst
+                widget: text
+                required: true
+                hint: Dvije-tri rečenice – rezultat, mjesto, imena.
+              - name: slika
+                label: Fotografija
+                widget: image
+                required: false
+                hint: Nije obvezno. Fotografija se automatski smanjuje.
+              - name: izvor
+                label: Poveznica na objavu ili članak
+                widget: string
+                required: false
+                hint: Npr. poveznica na Facebook objavu ili članak na portalu. Klik na karticu vodi ovamo.
+              - name: izvorNaziv
+                label: Naziv izvora
+                widget: select
+                required: false
+                options:
+                  - FACEBOOK · GRUPA KLUBA
+                  - ORIONINFOVK.COM
+                  - NOVOSTI.HR
+                  - GK HRVATSKI SOKOL
+                hint: Ispisuje se iznad naslova kartice.
+
+      # ---------------- GALERIJA ----------------
+      - name: galerija
+        label: Galerija
+        file: /sadrzaj/galerija.json
+        format: json
+        fields:
+          - name: fotografije
+            label: Fotografije
+            label_singular: fotografiju
+            widget: list
+            add_to_top: true
+            summary: '{{fields.datum}} – {{fields.opis}}'
+            fields:
+              - { name: slika, label: Fotografija, widget: image, required: true }
+              - { name: opis, label: Opis, widget: string, required: true, hint: 'Kratko, npr. „Mlađe juniorke – ekipna bronca, Osijek"' }
+              - { name: datum, label: Datum, widget: datetime, type: date, required: true }
+              - { name: izvor, label: Poveznica na izvornu objavu, widget: string, required: false }
+              - { name: mala, label: Sličica (ne mijenjati), widget: hidden, required: false }
+
+      # ---------------- TRENERI ----------------
+      - name: treneri
+        label: Treneri i suci
+        file: /sadrzaj/treneri.json
+        format: json
+        fields:
+          - name: treneri
+            label: Treneri
+            label_singular: trenera
+            widget: list
+            summary: '{{fields.ime}}'
+            fields:
+              - { name: ime, label: Ime i prezime, widget: string, required: true }
+              - { name: uloga, label: Uloga, widget: string, required: true, hint: 'Npr. „Trenerica · sutkinja"' }
+              - { name: program, label: Program, widget: string, required: false, hint: 'Npr. „Ženska sportska gimnastika"' }
+
+      # ---------------- RASPORED ----------------
+      - name: raspored
+        label: Raspored treninga
+        file: /sadrzaj/raspored.json
+        format: json
+        fields:
+          - { name: sezona, label: Sezona, widget: string, hint: 'Npr. 2026./2027.' }
+          - { name: dvorana, label: Dvorana, widget: string }
+          - { name: napomena, label: Napomena ispod tablice, widget: text, required: false }
+          - name: grupe
+            label: Grupe
+            label_singular: grupu
+            widget: list
+            summary: '{{fields.naziv}}'
+            fields:
+              - name: naziv
+                label: Grupa
+                widget: string
+                required: true
+                hint: 'Naziv neka počinje s „Gombaonica", „Rekreativna" ili „Natjecatelj" – tada se termini sami prikazuju i na karticama programa i u pristupnici.'
+              - { name: opis, label: Opis (dob ili program), widget: string, required: false }
+              - { name: pon, label: Ponedjeljak, widget: string, required: false, hint: 'Npr. 19:30–20:30, prazno ako nema treninga' }
+              - { name: uto, label: Utorak, widget: string, required: false }
+              - { name: sri, label: Srijeda, widget: string, required: false }
+              - { name: cet, label: Četvrtak, widget: string, required: false }
+              - { name: pet, label: Petak, widget: string, required: false }
+              - { name: sub, label: Subota, widget: string, required: false }
+
+      # ---------------- PODACI KLUBA ----------------
+      - name: klub
+        label: Kontakt i članarina
+        file: /sadrzaj/klub.json
+        format: json
+        fields:
+          - { name: telefon, label: Telefon, widget: string }
+          - { name: email, label: E-pošta, widget: string }
+          - { name: clanarina, label: Članarina, widget: string, required: false, hint: 'Npr. „25 € mjesečno" ili „informacije kod trenera"' }
+          - { name: iban, label: IBAN, widget: string, required: false, hint: Ako je prazno, red s IBAN-om se ne prikazuje. }
+          - { name: facebook, label: Facebook grupa, widget: string, required: false }

@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GK Hrvatski Sokol Vinkovci</title>
+  <meta name="description" content="Gimnastički klub „Hrvatski sokol" Vinkovci – muška i ženska sportska gimnastika za djecu i mlade – više od 120 godina sokolske tradicije. Programi, raspored treninga, upisi i kontakt.">
+  <link rel="icon" href="img/logo.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=6">
+</head>
+<body>
+
+<!-- ============================================================
+     NAPOMENA ZA UREĐIVANJE
+     Polja označena klasom "todo" (žuto) su zamjenski tekst.
+     Izvori podataka (27. 11. 2026.):
+       - naziv, sjedište, OIB: CompanyWall (registar; ondje 2002. = upis
+         današnje udruge u registar, ne osnutak)
+       - osnutak sokolskog društva u Vinkovcima 1905.: stručni rad na
+         hrcak.srce.hr (hrcak.srce.hr/file/259280) – potvrđeno (Dora, 27. 11. 2026.)
+       - "više od 120 godina u kontinuitetu": podatak kluba (Dora); FB objava
+         kluba 3. 10. 2025. "Tek nam je 120!" i pozivnica na svečanu akademiju
+         "120 godina Hrvatskog sokola Vinkovci 1905.–2025."
+       - dvorana, satnica: FB objava kluba 3. 9. 2026. (sezona 2026./2027.);
+         rekreativna grupa dječaci = isti termin kao djevojčice, uto i čet
+         (ispravak Dora, 29. 11. 2026. – FB objava navodi pon i sri)
+       - programi (gombaonica, rekreativna grupa = "gimnastička početnica" iz
+         objava kluba, osnovni/obavezni/slobodni): Dora, 27. 11. 2026.
+       - treneri i rezultati: članci Orion info 2021.–2026., novosti.hr i FB grupa
+       - SADRŽAJ (novosti, galerija, treneri, raspored, kontakt) UREĐUJE SE
+         PREKO /admin (Sveltia CMS) i sprema u mapu sadrzaj/*.json.
+         Tekst ove stranice (programi, o klubu, tradicija) mijenja se ovdje.
+       - Facebook grupa: facebook.com/groups/247378768691708
+         (klub nema Instagram ni drugu društvenu mrežu)
+       - prethodna verzija dizajna: _arhiva/index_2026-11-27_prije-redizajna.html
+     ============================================================ -->
+
+<header class="site-header" id="vrh">
+  <div class="wrap header-inner">
+    <a class="brand" href="#vrh" aria-label="Početna">
+      <span class="brand-logo"><img src="img/logo.jpg" alt="Grb GK Hrvatski sokol Vinkovci" width="46" height="48"></span>
+      <span class="brand-text">
+        <small>Gimnastički klub</small>
+        <strong>Hrvatski sokol</strong>
+        <em>Vinkovci</em>
+      </span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="izbornik" aria-label="Izbornik">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="izbornik" class="nav">
+      <a href="#o-klubu">O klubu</a>
+      <a href="#programi">Programi</a>
+      <a href="#treninzi">Treninzi</a>
+      <a href="novosti.html">Rezultati</a>
+      <a href="galerija.html">Galerija</a>
+      <a href="#kontakt">Kontakt</a>
+      <a class="btn btn-small" href="pristupnica.html">Upiši se</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- NASLOVNA -->
+  <section class="hero">
+    <img class="hero-photo" src="img/galerija/2026-09-nastup-pozornica.jpg" alt="Nastup gimnastičara i gimnastičarki GK Hrvatski sokol Vinkovci">
+    <div class="wrap">
+      <div class="hero-inner">
+        <span class="hero-badge"><img src="img/logo.jpg" alt="">Od 1905. · najstariji sportski klub u gradu</span>
+        <h1>Gimnastika u Vinkovcima <span class="accent">više od 120 godina</span></h1>
+        <p class="lead">Muška i ženska sportska gimnastika za djecu i mlade – od prvih kolutova u gombaonici do naslova prvaka Hrvatske.</p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="pristupnica.html">Upiši dijete</a>
+          <a class="btn btn-ghost" href="#programi">Pogledaj programe</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PREDNOSTI -->
+  <div class="perks">
+    <div class="wrap perks-grid">
+      <div class="perk">
+        <span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>
+        <div><h3>Upisi tijekom cijele godine</h3><p>Dođite u dvoranu u terminu treninga i isprobajte gimnastiku.</p></div>
+      </div>
+      <div class="perk">
+        <span class="ico"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span>
+        <div><h3>Od predškolske dobi</h3><p>Gombaonica za najmlađe i rekreativna grupa za školarce.</p></div>
+      </div>
+      <div class="perk">
+        <span class="ico"><svg viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4zM17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg></span>
+        <div><h3>Do Prvenstva Hrvatske</h3><p>Natjecateljski programi s iskusnim trenerima i sucima.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- O KLUBU -->
+  <section class="section" id="o-klubu">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">O klubu</p>
+        <h2>Dobro došli u <span class="accent">Hrvatski sokol</span></h2>
+        <p class="lead-p">„Hrvatski sokol" u Vinkovcima već više od 120 godina u kontinuitetu djeluje kao gimnastički klub – čuvajući sokolsku ideju zdravog tijela, discipline i zajedništva.</p>
+        <p>Naši gimnastičari i gimnastičarke redovito nastupaju u kolima Kupa Hrvatske (regija Istok) i na Prvenstvu Hrvatske. Klub nema vlastitu dvoranu nego trenira u školskoj – zato su postignuti rezultati još vrjedniji.</p>
+        <div class="features">
+          <div class="feature">
+            <span class="ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 4 6"/></svg></span>
+            <h3>Za svu djecu</h3><p>Djevojčice i dječaci od predškolske dobi naviše.</p>
+          </div>
+          <div class="feature">
+            <span class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg></span>
+            <h3>Stručni treneri</h3><p>Pet trenera, ujedno i gimnastičkih sudaca.</p>
+          </div>
+          <div class="feature">
+            <span class="ico"><svg viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/></svg></span>
+            <h3>Rezultati</h3><p>Prvaci Hrvatske i ekipno zlato na državnom prvenstvu.</p>
+          </div>
+          <div class="feature">
+            <span class="ico"><svg viewBox="0 0 24 24"><path d="M4 21V9l8-6 8 6v12M9 21v-6h6v6"/></svg></span>
+            <h3>Tradicija</h3><p>Sokolsko društvo osnovano je u Vinkovcima 1905.</p>
+          </div>
+        </div>
+      </div>
+      <div class="split-img"><img src="img/galerija/2025-08-gimnasticarke-sprava.jpg" alt="Gimnastičarke kluba na spravi" loading="lazy"></div>
+    </div>
+  </section>
+
+  <!-- BROJKE -->
+  <section class="stats" aria-label="Klub u brojkama">
+    <div class="wrap stats-grid">
+      <div><strong>120+</strong><span>godina tradicije</span></div>
+      <div><strong>5</strong><span>programa treninga</span></div>
+      <div><strong>5</strong><span>trenera i sudaca</span></div>
+      <div><strong>2×</strong><span>prvak Hrvatske</span></div>
+    </div>
+  </section>
+
+  <!-- PROGRAMI -->
+  <section class="section section-alt" id="programi">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Programi</p>
+        <h2>Za svaku dob i <span class="accent">razinu</span></h2>
+        <p class="lead-p">Počnite u gombaonici ili rekreativnoj grupi, a kad dijete poželi više – tu su natjecateljski programi.</p>
+      </div>
+      <div class="prog-grid">
+        <article class="prog">
+          <div class="prog-img"><img src="img/galerija/2026-09-djecji-crtezi.jpg" alt="Dječji crteži gimnastike" loading="lazy"></div>
+          <div class="prog-body">
+            <span class="prog-tag sand">Predškolska dob</span>
+            <h3>Gombaonica</h3>
+            <p>Za djevojčice i dječake predškolske dobi. Prvi susret s gimnastikom kroz igru: kolutovi, ravnoteža, skokovi i koordinacija.</p>
+            <p class="prog-when"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-termin="Gombaonica">uto i čet · 19:30–20:30</span></p>
+          </div>
+        </article>
+        <article class="prog">
+          <div class="prog-img"><img src="img/galerija/2025-02-trening-djevojcice.jpg" alt="Trening rekreativne grupe" loading="lazy"></div>
+          <div class="prog-body">
+            <span class="prog-tag sand">Školski uzrast</span>
+            <h3>Rekreativna grupa</h3>
+            <p>Gimnastička početnica za djevojčice i dječake – osnovni elementi na tlu i spravama, snaga, gipkost i pravilno držanje.</p>
+            <p class="prog-when"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-termin="Rekreativna">uto i čet · 19:30–20:30</span></p>
+          </div>
+        </article>
+        <article class="prog">
+          <div class="prog-img"><img src="img/galerija/2026-10-osijek-mladje-juniorke.jpg" alt="Mlađe juniorke s medaljama" loading="lazy"></div>
+          <div class="prog-body">
+            <span class="prog-tag">Natjecateljski</span>
+            <h3>Osnovni program</h3>
+            <p>Prvi korak u natjecanja – nastupi u kolima Kupa Hrvatske, regija Istok.</p>
+            <p class="prog-when"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-termin="Natjecatelj">pon i sri 19:30–21:30, sub 10:00–12:00</span></p>
+          </div>
+        </article>
+        <article class="prog">
+          <div class="prog-img"><img src="img/galerija/2025-08-gimnasticarke-ekipa.jpg" alt="Ekipa gimnastičarki" loading="lazy"></div>
+          <div class="prog-body">
+            <span class="prog-tag">Natjecateljski</span>
+            <h3>Obavezni program</h3>
+            <p>Zadani sastavi po kategorijama – kvalifikacije za Kup i Prvenstvo Hrvatske.</p>
+            <p class="prog-when"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-termin="Natjecatelj">pon i sri 19:30–21:30, sub 10:00–12:00</span></p>
+          </div>
+        </article>
+        <article class="prog">
+          <div class="prog-img"><img src="img/galerija/2026-10-osijek-juniori-1.jpg" alt="Juniori s medaljama i peharom" loading="lazy"></div>
+          <div class="prog-body">
+            <span class="prog-tag">Natjecateljski</span>
+            <h3>Slobodni program</h3>
+            <p>Najzahtjevnija razina – vlastiti sastavi i nastupi na Prvenstvu Hrvatske.</p>
+            <p class="prog-when"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-termin="Natjecatelj">pon i sri 19:30–21:30, sub 10:00–12:00</span></p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRENINZI -->
+  <section class="section" id="treninzi">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Treninzi</p>
+        <h2>Raspored <span class="accent" data-sezona>2026./2027.</span></h2>
+      </div>
+      <p class="where"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span data-dvorana>Dvorana OŠ I. G. Kovačića i OŠ J. Kozarca (4. i 3. škola), Hrvatskih žrtava 11, Vinkovci</span></p>
+      <div class="table-wrap">
+        <table class="schedule">
+          <thead>
+            <tr><th>Grupa</th><th>Pon</th><th>Uto</th><th>Sri</th><th>Čet</th><th>Pet</th><th>Sub</th></tr>
+          </thead>
+          <tbody data-raspored>
+            <tr><th>Gombaonica<small>predškolska dob</small></th><td>–</td><td class="on"><span>19:30–20:30</span></td><td>–</td><td class="on"><span>19:30–20:30</span></td><td>–</td><td>–</td></tr>
+            <tr><th>Rekreativna grupa<small>djevojčice i dječaci, školski uzrast</small></th><td>–</td><td class="on"><span>19:30–20:30</span></td><td>–</td><td class="on"><span>19:30–20:30</span></td><td>–</td><td>–</td></tr>
+            <tr><th>Natjecatelji/ce<small>osnovni, obavezni, slobodni program</small></th><td class="on"><span>19:30–21:30</span></td><td>–</td><td class="on"><span>19:30–21:30</span></td><td>–</td><td>–</td><td class="on"><span>10:00–12:00</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small" style="margin-top:1rem" data-napomena>Treninzi od 7. rujna 2026. O promjenama termina obavještavamo u dvorani i u Facebook grupi kluba.</p>
+    </div>
+  </section>
+
+  <!-- TRADICIJA -->
+  <section class="section section-alt" id="tradicija">
+    <div class="wrap split">
+      <div class="split-img"><img src="img/galerija/2025-10-120-godina-pozivnica.jpg" alt="Pozivnica na svečanu akademiju 120 godina Hrvatskog sokola Vinkovci" loading="lazy"></div>
+      <div>
+        <p class="eyebrow">Tradicija</p>
+        <h2>Više od stoljeća <span class="accent">sokolske gimnastike</span></h2>
+        <p class="lead-p">Najstarije društvo i sportski klub u gradu – generacije Vinkovčana prošle su kroz sokolsku dvoranu.</p>
+        <ul class="heritage-list">
+          <li><b>1905.</b><span>U Vinkovcima se osniva sokolsko društvo.</span></li>
+          <li><b>2002.</b><span>Klub je upisan u registar kao GK „Hrvatski sokol" Vinkovci.</span></li>
+          <li><b>2023.</b><span>Patrik Kordić prvak Hrvatske u obaveznom programu.</span></li>
+          <li><b>2024.</b><span>Patrik ponovno prvak, Roko Maslać brončani.</span></li>
+          <li><b>2025.</b><span>Svečana akademija „120 godina Hrvatskog sokola Vinkovci".</span></li>
+          <li><b>2026.</b><span>Ekipno zlato na Prvenstvu Hrvatske.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRENERI -->
+  <section class="section" id="treneri">
+    <div class="wrap">
+      <div class="section-head centered">
+        <p class="eyebrow">Treneri i suci</p>
+        <h2>Naš <span class="accent">stručni tim</span></h2>
+      </div>
+      <div class="coaches" data-treneri>
+        <article class="coach"><div class="avatar" aria-hidden="true">MMA</div><h3>Magdalena Mijaković Alozieuwa</h3><p class="role">Trenerica · sutkinja</p><p class="small">Ženska sportska gimnastika</p></article>
+        <article class="coach"><div class="avatar" aria-hidden="true">VL</div><h3>Vukosava Lozanović</h3><p class="role">Trenerica</p><p class="small">Ženska sportska gimnastika</p></article>
+        <article class="coach"><div class="avatar" aria-hidden="true">DP</div><h3>Dunja Perica</h3><p class="role">Trenerica · sutkinja</p><p class="small">Ženska sportska gimnastika</p></article>
+        <article class="coach"><div class="avatar" aria-hidden="true">TG</div><h3>Tomislav Gudek</h3><p class="role">Trener · sudac</p><p class="small">Muška sportska gimnastika</p></article>
+        <article class="coach"><div class="avatar" aria-hidden="true">MS</div><h3>Marko Simon</h3><p class="role">Trener · sudac</p><p class="small">Muška sportska gimnastika</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOVOSTI -->
+  <section class="section section-alt" id="novosti">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Novosti i rezultati</p>
+        <h2>Iz života <span class="accent">kluba</span></h2>
+      </div>
+      <div class="news news-cards" data-novosti="3">
+        <p class="small">Novosti se učitavaju… <a href="novosti.html">Otvori sve novosti</a></p>
+      </div>
+      <p class="center"><a class="btn" href="novosti.html">Sve novosti i rezultati</a></p>
+    </div>
+  </section>
+
+  <!-- GALERIJA -->
+  <section class="section" id="galerija">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Galerija</p>
+        <h2>Trenutci s treninga <span class="accent">i natjecanja</span></h2>
+      </div>
+      <div class="gallery gallery-photos" data-galerija="8"></div>
+      <p class="center"><a class="btn" href="galerija.html">Cijela galerija</a></p>
+    </div>
+  </section>
+
+  <!-- UPISI -->
+  <section class="section cta" id="upisi">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">Upisi</p>
+        <h2>Dođite vježbati <span class="accent">s nama!</span></h2>
+        <ol class="steps">
+          <li><span>1</span><div><h3>Ispunite pristupnicu</h3><p>Online u nekoliko minuta ili ispisanu na papiru, s potpisom roditelja.</p></div></li>
+          <li><span>2</span><div><h3>Dođite na trening</h3><p>U terminu grupe prema dobi djeteta – treneri će vas dočekati u dvorani.</p></div></li>
+          <li><span>3</span><div><h3>Postanite Sokol!</h3><p>Predajte potpisanu pristupnicu trenerima i uplatite članarinu.</p></div></li>
+        </ol>
+        <ul class="checklist">
+          <li>Dvorana 4. i 3. škole</li>
+          <li>Članarina: <span data-klub="clanarina">informacije kod trenera</span></li>
+          <li>Sportska odjeća</li>
+        </ul>
+        <a class="btn" href="pristupnica.html">Ispuni pristupnicu</a>
+      </div>
+      <div class="split-img"><img src="img/galerija/2025-02-trening-stoj.jpg" alt="Trening – stoj uz ribstole" loading="lazy"></div>
+    </div>
+  </section>
+
+  <!-- KONTAKT -->
+  <section class="section" id="kontakt">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">Kontakt</p>
+        <h2>Javite <span class="accent">nam se</span></h2>
+        <dl class="contact">
+          <dt>Klub</dt><dd>Gimnastički klub „Hrvatski sokol" Vinkovci</dd>
+          <dt>Sjedište</dt><dd>Rudina Sopot 10, 32100 Vinkovci</dd>
+          <dt>Dvorana</dt><dd>Hrvatskih žrtava 11, Vinkovci (4. i 3. škola)</dd>
+          <dt>Telefon</dt><dd data-klub="telefon"><a href="tel:+38598860213">098 860 213</a></dd>
+          <dt>E-pošta</dt><dd data-klub="email"><a href="mailto:magda1975@hotmail.com">magda1975@hotmail.com</a></dd>
+          <dt>OIB</dt><dd>37150298340</dd>
+          <dt data-iban-red>IBAN</dt><dd data-klub="iban" data-iban-red class="todo">[UPISATI – za uplatu članarine]</dd>
+        </dl>
+        <a class="btn fb-btn" href="https://www.facebook.com/groups/247378768691708" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8z"/></svg>Facebook grupa kluba</a>
+      </div>
+      <div class="map">
+        <iframe title="Karta – Vinkovci" loading="lazy"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=18.78%2C45.27%2C18.84%2C45.30&amp;layer=mapnik"></iframe>
+        <p class="small"><a href="https://www.google.com/maps/search/?api=1&amp;query=Hrvatskih+%C5%BErtava+11%2C+Vinkovci" target="_blank" rel="noopener">Otvori dvoranu na karti →</a></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span class="brand-logo"><img src="img/logo.jpg" alt=""></span>
+      <p>© <span id="godina">2026</span> GK „Hrvatski sokol" Vinkovci · OIB 37150298340</p>
+    </div>
+    <a href="pristupnica.html">Pristupnica</a>
+    <a href="https://www.facebook.com/groups/247378768691708" target="_blank" rel="noopener">Facebook</a>
+    <a href="#vrh">Na vrh ↑</a>
+  </div>
+</footer>
+
+<script src="js/main.js?v=7"></script>
+<script src="js/termini.js?v=1"></script>
+</body>
+</html>
